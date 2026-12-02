@@ -1,10 +1,10 @@
 # EMBERGARDEN — A Year in Twelve Beds
 
-![competition](https://make.fun/badge/best-gardening-game-20261201-2200.svg)
-![rank](https://make.fun/badge/best-gardening-game-20261201-2200/seriwinda24-del/best-gardening-game-20261201-2200/rank.svg)
-![reward](https://make.fun/badge/best-gardening-game-20261201-2200/seriwinda24-del/best-gardening-game-20261201-2200/reward.svg)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/seriwinda24-del/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/seriwinda24-del/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
 
-An entry for make.fun's **Make the best gardening game** bounty ($100, 50 paid places).
+An entry for [make.fun's **Make the best gardening game**](https://make.fun/bounty/best-gardening-game-20261201-2200) bounty ($100, 50 paid places).
 
 ## The game
 
